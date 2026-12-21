@@ -2,7 +2,7 @@
 
 ## QA Júnior em formação | Testes Manuais e de API | Automação e análise de testes
 
-Estou de mudança para **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
+Moro em **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
 
 Desenvolvo projetos acadêmicos, autorais e de estudo com foco em testes de software, documentação técnica, validação de APIs, automação e qualidade de interfaces.
 
