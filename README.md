@@ -1,8 +1,8 @@
 # Sidinei Schaedler
 
-## QA Júnior em formação | Testes Manuais e de API | Automação e análise de testes | ADS Feevale
+## QA Júnior em formação | Testes Manuais e de API | Automação e análise de testes
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Universidade Feevale**, direcionando minha carreira para **Quality Assurance**.
+Estou de mudança para **Palhoça (SC)**. Busco oportunidades em QA Júnior e suporte de aplicações em Palhoça, São José, na Grande Florianópolis ou em trabalho remoto.
 
 Desenvolvo projetos acadêmicos, autorais e de estudo com foco em testes de software, documentação técnica, validação de APIs, automação e qualidade de interfaces.
 
@@ -45,7 +45,7 @@ Portfólio profissional desenvolvido com HTML, CSS e JavaScript, com foco em pro
 
 ## Objetivo profissional
 
-Busco oportunidade como **QA Júnior**, estágio em tecnologia ou suporte técnico com foco em qualidade, onde eu possa aplicar organização, documentação, análise de falhas e melhoria contínua.
+Quero aplicar minha experiência em suporte técnico à investigação de falhas, à documentação de testes e à melhoria da qualidade do software.
 
 ## Contato
 
